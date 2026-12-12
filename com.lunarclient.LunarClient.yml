@@ -28,8 +28,8 @@ modules:
     buildsystem: simple
     sources:
       - type: file
-        url: https://launcher-releases.lunarclientprod.com/master/6e18b5a4f4ebbd4c7ecff572f1700cedce1f248bcb157adce5ec49be9e081a23/Lunar%20Client-3.8.6-ow.AppImage
-        sha256: b10fb2ad6ac967949b1e6ba7be91a15a5cf97e16c240c3210b5067057b80eaf5
+        url: https://launcher-releases.lunarclientprod.com/master/6e18b5a4f4ebbd4c7ecff572f1700cedce1f248bcb157adce5ec49be9e081a23/Lunar%20Client-3.8.7-ow.AppImage
+        sha256: c61d92f9ee7c152896955fe0ae130f15fba43d41289ae153ccfb7eef9892d26a
         dest-filename: lunar-client.appimage
         x-checker-data:
           type: rotating-url
